@@ -1,0 +1,21 @@
+:root { --text: #000000; --heading: #0b4fbf; --line: #c8d3e6; --panel: #f2f6fc; }
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; color: var(--text); line-height: 1.5; max-width: 960px; margin: 0 auto; padding: 1rem; }
+h1, h2, h3 { color: var(--heading); }
+nav { border-bottom: 2px solid var(--heading); padding-bottom: .5rem; margin-bottom: 1rem; }
+nav a { margin-right: 1rem; color: var(--heading); font-weight: bold; text-decoration: none; }
+label { display: block; margin-top: .8rem; font-weight: bold; }
+input, textarea, select { width: 100%; padding: .5rem; border: 1px solid var(--line); border-radius: 4px; font: inherit; }
+button { margin-top: 1rem; padding: .6rem 1.2rem; cursor: pointer; border: 1px solid var(--heading); background: var(--panel); border-radius: 4px; font: inherit; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid var(--line); padding: .5rem; text-align: left; vertical-align: top; }
+th { background: var(--panel); color: var(--heading); }
+td form { display: inline; } td button { margin-top: 0; }
+.badge { padding: .15rem .5rem; border: 1px solid #000; border-radius: 4px; }
+.card { background: var(--panel); border: 1px solid var(--line); padding: 1rem; border-radius: 6px; margin: .8rem 0; }
+.flash { padding: .6rem; border-radius: 4px; border: 1px solid #000; }
+.flash.error { background: #fdecec; } .flash.ok { background: #eaf6ea; }
+.hint { font-size: .85rem; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 0; }
+@media (max-width: 600px) { table, thead, tbody, tr, td, th { display: block; } thead { display: none; } }
+@media print { nav, button, .skip { display: none; } body { max-width: none; } }
